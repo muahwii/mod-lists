@@ -738,7 +738,7 @@
     "repositoryName": ""
   },
   {
-    "title": "I Heart Rebirth: Director's Cut (OpenMW 0.50)",
+    "title": "I Heart Rebirth: Director's Cut (OpenMW)",
     "description": "A lean, vanilla-faithful OpenMW 0.50 modlist uniting I Heart Vanilla: Director's Cut, Morrowind Rebirth, Tamriel Rebuilt, Project Tamriel, and Precision & Momentum true 3D physical combat - with working mainland/Vvardenfell travel and zero city-overhaul bloat.",
     "author": "muahwii",
     "maintainers": [
@@ -762,7 +762,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/card_large.webp",
       "readme": "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/README.md",
-      "download": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v1.5/I.Heart.Rebirth.wabbajack",
+      "download": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.1.8/I.Heart.Rebirth.wabbajack",
       "machineURL": "i_heart_rebirth",
       "discordURL": "",
       "websiteURL": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut",
